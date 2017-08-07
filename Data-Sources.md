@@ -1,0 +1,1 @@
+Los Angeles - https://data.lacounty.gov/Public-Health/LOS-ANGELES-COUNTY-RESTAURANTS-AND-MARKETS-VIOLATI/b9ey-v6ni?category=Public-Health&view_name=LOS-ANGELES-COUNTY-RESTAURANTS-AND-MARKETS-VIOLATI
